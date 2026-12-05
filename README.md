@@ -32,7 +32,7 @@ Atackizero — самодельный мини-ПК. Внутри Orange Pi Zero
 | Экран | [Waveshare 3.2inch HDMI LCD (H)](https://www.waveshare.com/3.2inch-hdmi-lcd-h.htm), IPS, 480×800, без тача |
 | Клавиатура | [M5Stack Unit CardKB2](https://docs.m5stack.com/en/unit/Unit_CardKB2), 42 клавиши, в этой сборке по I2C |
 | Питание | Модуль зарядки Li-ion с повышением до 5 В, 3 А, Type-C (IP5310) |
-| Аккумулятор | Heltec V4, 3,7 В, 3000 мА·ч, PL103665 |
+| Аккумулятор | 3,7 В, 3000 мА·ч, PL103665, 36×68×10 мм |
 | USB | Плата [USBHUB_1T4, 29,5×18,8 мм](https://www.3dcontentcentral.cn/Download-Model.aspx?catalogid=171&id=2502883), автор модели wowai cheng, 13 апреля 2024, и два разъёма USB-A |
 | Видео | Шлейф и адаптер HDMI-HD → Mini-HD SPEEDIER на Mini HDMI платы |
 | Корпус | Собственная модель, в Shapr3D тело называется «Корпус для ATACKIPI» |

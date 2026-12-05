@@ -11,7 +11,7 @@
 | M5Stack Unit CardKB2 | [docs.m5stack.com](https://docs.m5stack.com/en/unit/Unit_CardKB2) |
 | USBHUB_1T4, 29,5×18,8 мм | Модель wowai cheng, 13 апреля 2024, [3D ContentCentral](https://www.3dcontentcentral.cn/Download-Model.aspx?catalogid=171&id=2502883) |
 | Модуль заряда и Step-Up 5 В, 3 А | Плата на контроллере IP5310 |
-| Аккумулятор Heltec V4, 3,7 В, 3000 мА·ч, PL103665 | Ячейка в сборке |
+| Аккумулятор 3,7 В, 3000 мА·ч, PL103665, 36×68×10 мм | Ячейка в сборке |
 | Адаптер HDMI-HD → Mini-HD SPEEDIER | Шлейф изображения на Mini HDMI платы |
 
 В дереве STEP клавиатура встречается и как CardKB2 по описанию сборки, и как импортированные тела `cardkb.step`, `CardKB(No Groove Connector).stl`, `M5Stack CardKB ATMega8A`.
