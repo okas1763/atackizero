@@ -15,15 +15,3 @@
 | Адаптер HDMI-HD → Mini-HD SPEEDIER | Шлейф изображения на Mini HDMI платы |
 
 В дереве STEP клавиатура встречается и как CardKB2 по описанию сборки, и как импортированные тела `cardkb.step`, `CardKB(No Groove Connector).stl`, `M5Stack CardKB ATMega8A`.
-
-## Что ещё попало в экспорт Shapr3D
-
-Shapr3D выгрузил в те же STEP библиотечные тела, которые были в документе. Среди имён есть:
-
-- `RASPBERRY_PI_5.STEP` и детали платы Raspberry Pi 5
-- `Geekworm X1001` / `Geekwork X1001 NVME Hat`
-- `SparkFun_Blackberry_Trackballer_Breakout.stl`
-- корпусный разъём M.2 и модель `sk hynix nvme`
-- стандартный крепёж DIN
-
-Собранный Atackizero, как он описан в README, на этих платах не основан: компьютер в корпусе — Orange Pi Zero 3W. Имена Raspberry Pi, Geekworm и остальных библиотечных тел оставлены как в файле, без смены геометрии.
