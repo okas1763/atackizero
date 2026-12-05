@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Atackizero">
+  <rect width="1200" height="360" fill="#121418"/>
+  <rect x="36" y="36" width="1128" height="288" fill="none" stroke="#e2a23a" stroke-width="2"/>
+  <rect x="36" y="36" width="14" height="288" fill="#e2a23a"/>
+  <text x="80" y="148" fill="#f6f3ec" font-family="Georgia, 'Times New Roman', serif" font-size="68">ATACKIZERO</text>
+  <text x="82" y="204" fill="#e2a23a" font-family="Georgia, 'Times New Roman', serif" font-size="28">Карманный Linux-мини-ПК</text>
+  <text x="82" y="258" fill="#b7b1a6" font-family="Georgia, 'Times New Roman', serif" font-size="22">Orange Pi Zero 3W · дисплей 3,2″ · CardKB2 · Li-ion</text>
+</svg>
